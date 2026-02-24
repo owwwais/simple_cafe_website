@@ -1,0 +1,69 @@
+{
+    "Hero": {
+        "title_part1": "The Art of",
+        "title_part2": "EXTRACTION.",
+        "explore": "Explore the Roast"
+    },
+    "Navbar": {
+        "roastery": "The Roastery",
+        "process": "The Process",
+        "tasting": "Tasting Notes",
+        "shop": "Shop 3D"
+    },
+    "Process": {
+        "title": "The Process",
+        "phases": {
+            "sourcing": {
+                "title": "Sourcing",
+                "desc": "Discovering high-altitude beans with exceptional character and traceable origins."
+            },
+            "roasting": {
+                "title": "Roasting",
+                "desc": "Precision roasting techniques map the exact thermal curve to unlock deep, complex flavors."
+            },
+            "brewing": {
+                "title": "Brewing",
+                "desc": "The perfect extraction, mathematically calibrated for peak sensory experience."
+            }
+        }
+    },
+    "FlavorMatrix": {
+        "title": "Sensory Profile",
+        "labels": {
+            "acidity": "Acidity",
+            "body": "Body",
+            "sweetness": "Sweet"
+        },
+        "beans": {
+            "ethiopia": {
+                "name": "Ethiopian Yirgacheffe",
+                "notes": "Floral, Peach, Black Tea"
+            },
+            "colombia": {
+                "name": "Colombian Supremo",
+                "notes": "Chocolate, Caramel, Nuts"
+            },
+            "panama": {
+                "name": "Panama Geisha",
+                "notes": "Jasmine, Bergamot, Honey"
+            },
+            "sumatra": {
+                "name": "Sumatran Mandheling",
+                "notes": "Earthy, Cedar, Dark Choc"
+            }
+        }
+    },
+    "Retail": {
+        "title": "The Lumina Reserve",
+        "options": {
+            "whole": "Whole Bean",
+            "espresso": "Espresso Grind",
+            "filter": "Filter Grind"
+        },
+        "price": "$28.00",
+        "addToCart": "Reserve Bag"
+    },
+    "Footer": {
+        "newsletter": "Subscribe for fresh drops"
+    }
+}
